@@ -1,5 +1,8 @@
 # Shorts Animados com o Claude
 
+Feita por [Matheus Celtic](https://matheusceltic.com), criador da Criadores IA. Guia completo em português: [matheusceltic.com/guias/shorts-animados-virais-ia/](https://matheusceltic.com/guias/shorts-animados-virais-ia/) · [YouTube](https://www.youtube.com/@celticmatheus1)
+
+
 Skill gratuita para o Claude Code que cria **shorts verticais de 55-70 s** no estilo "personagens 2D chapados num
 mundo 3D colorido": contorno de tinta, cidade pintada, desfoque de lente, câmera deslizando, trilha e efeitos
 sonoros. Tudo é renderizado com three.js dentro do Remotion, **no seu próprio computador**. Não usa gerador de
