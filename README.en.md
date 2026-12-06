@@ -33,3 +33,10 @@ Claude then follows `SKILL.md`: topic and facts, then script, then voice, then t
 
 ## License
 The code and docs are MIT (see `LICENSE`). The reference frames are included for style study only.
+
+---
+
+## About Criadores IA
+
+This adaptation is part of **Criadores IA**, Matheus Celtic's community that teaches you to make videos with AI and grow YouTube channels, with ready-made skills, lessons and a group of creators.
+This skill's page: https://matheusceltic.com/skills/short-cartoon-3d-claude/ · Criadores IA: https://matheusceltic.com/criadoresia/en/

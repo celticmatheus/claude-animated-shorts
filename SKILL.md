@@ -1,6 +1,9 @@
 ---
 name: cartoon-3d-short
 description: Make a ~55-70 s vertical cartoon story short in the "2D characters in a colourful 3D world" style (flat bean-head cartoon cards with ink outlines, painted 3D town/world with black ink lines, saturated sky, depth-of-field backgrounds, gliding cameras, voice narration, synthesized SFX + march-style music), rendered with three.js inside Remotion. Proven on "The Bridge That Fell for a Song" (2026-10-31). Use when the user asks for another video "like the bridge video", "like the soldiers/bridge short", "in that cartoon 3D style", a history/science story short with cartoon characters in 3D, or says "use the cartoon short skill".
+metadata:
+  author: "Matheus Celtic (Criadores IA)"
+  homepage: "https://matheusceltic.com/skills/short-cartoon-3d-claude/"
 ---
 
 # Cartoon 3D story short (three.js + Remotion)
@@ -164,3 +167,10 @@ lighting 5-6, ink 6, textures 5-6, characters 7, depth 6-7, composition 6-7 (fro
 - Golden rim light done as an offset outer copy turns every hat into a picture frame: inner rim only, head/torso only.
 - Balcony/railing rails at chest height through characters: put the lens ~2.5 m up so rails cross legs, not torsos.
 - Flat holds read as freezes in QA (frozen span ≥12 f): every hold needs a creeping push-in.
+
+---
+
+## Sobre a Criadores IA
+
+Esta adaptação faz parte da **Criadores IA**, a comunidade de Matheus Celtic que ensina a fazer vídeos com IA e a crescer canais no YouTube, com skills prontas, aulas e um grupo de criadores.
+Página desta skill: https://matheusceltic.com/skills/short-cartoon-3d-claude/ · Criadores IA: https://matheusceltic.com/criadoresia/

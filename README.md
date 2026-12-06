@@ -61,3 +61,10 @@ você recebe o render em 2K e a mixagem de som.
 
 ## Licença
 Código e documentação sob licença MIT (veja `LICENSE`), mantendo o aviso de copyright do autor original.
+
+---
+
+## Sobre a Criadores IA
+
+Esta adaptação faz parte da **Criadores IA**, a comunidade de Matheus Celtic que ensina a fazer vídeos com IA e a crescer canais no YouTube, com skills prontas, aulas e um grupo de criadores.
+Página desta skill: https://matheusceltic.com/skills/short-cartoon-3d-claude/ · Criadores IA: https://matheusceltic.com/criadoresia/
